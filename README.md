@@ -43,15 +43,23 @@ Output goes to `dist/`.
 
 ## Deploy to GitHub Pages
 
-Pushes to `main` run `.github/workflows/deploy.yml`, which tests, builds, and deploys to GitHub Pages.
+### One-time setup
 
-Manual deploy (optional):
+1. Open https://github.com/icepaigez/ubo-pathfinder/settings/pages
+2. **Build and deployment → Source:** Deploy from a branch
+3. **Branch:** `gh-pages` / `/ (root)`
+4. Save
+
+The site will be at https://icepaigez.github.io/ubo-pathfinder/
+
+### Ongoing deploys
+
+- Pushes to `main` run `.github/workflows/deploy.yml` (test, build, publish `dist/` to `gh-pages`)
+- Or deploy manually:
 
 ```bash
 npm run deploy
 ```
-
-Then in repo **Settings → Pages**, set source to the `gh-pages` branch.
 
 ## CSV format
 
